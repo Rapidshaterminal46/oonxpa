@@ -1,4 +1,4 @@
 # 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
 pandas>=1.5,<3
-pyarrow>=10.0,<20
+pyarrow>=26.0.1,<27
 six>=1.17.0,<2
